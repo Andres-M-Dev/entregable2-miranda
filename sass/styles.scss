@@ -1,0 +1,23 @@
+    //RESET
+@use "base/reset";
+
+    //HOME
+@use "pages/home";
+
+    //FIGURAS
+@use "pages/figuras";
+
+    //LECTURA
+@use "pages/lectura";
+
+    //POLITICAS
+@use "pages/politicas";
+
+    //CARRITO
+@use "pages/carrito";
+
+    //TABLET
+@use "layout/mq-tablet";
+    
+    //DESKTOP
+@use "layout/mq-desktop";

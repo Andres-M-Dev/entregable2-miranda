@@ -1,0 +1,97 @@
+ //VARIABLES
+@use "../utilities/variables" as *;
+ 
+ //MIXIN
+@use "../utilities/mixin" as *;
+
+ /* estilos del header */
+ 
+header{
+top: 0; 
+z-index: 1000;
+display: flex;
+align-items: center;
+background: $black-bg;
+    .mx-auto{
+        img{
+            width: 10rem;
+            height: 5rem;
+        }
+    }
+    .estantes-home{
+        padding-right: 50rem;
+        column-gap:2rem;
+    }
+    button{
+        position: absolute;
+        left: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+}
+
+ /* estilos del main */
+
+ main{
+    flex: 1;
+    text-align: center;
+    h1,h2{
+        background-color: $purple-bg;
+        font-style: italic;
+        margin-bottom: 4rem;
+    }
+    h3{
+        font-size:larger
+    }
+    .carousel-item{
+        img{
+            height: 20rem;
+            padding-bottom: 4rem;
+        }
+    }
+    .productos{
+        @include productos(grid, repeat(2, 50%), auto, 4rem, 0.2rem, 4rem);
+            .producto{
+                &:hover{
+                    transform: scale(1.1);  
+                    transition: 0.5s;
+                }
+                img{
+                    @include img(10rem, 10rem, 0.1rem solid $font-color, 0.2rem);
+                        &:hover{
+                        box-shadow: 5px 5px 5px 5px $purple-bg;
+                        }
+                }
+                .precio{
+                    text-decoration: underline;
+                }
+                button{
+                    background-color: $purple-bg;
+                }
+                }
+            }      
+    }
+
+
+ /* estilos del footer */
+
+footer{
+    background-color: $purple-bg;
+    nav{
+        display: flex;
+        justify-content: space-between;
+        a{
+            color: $font-color;
+            img{
+                width: 1.5rem;
+                height: 1.5rem;
+            }
+        }
+        .social{
+            margin-right: 1rem;
+            h4{
+                font-size: larger;
+            }
+        }
+    }
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Tu carrito de compras en Litufiguras">
+        <!-- link de bootstrap -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+              rel="stylesheet"
+              integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+              crossorigin="anonymous">
+        <!-- link de css -->
+        <link rel="stylesheet" href="../css/main.css">
+        <!-- link de tipografía -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+        <title>Litufiguras-Carrito</title>
+    </head>
+ 
+    <body>
+        <header class="navbar navbar-dark position-sticky top-0">
+            <!-- logo para mobile -->
+            <a href="../index.html" class="mx-auto d-lg-none">
+                <img src="../img/general/logo-transparente.png"
+                     alt="logo de litufiguras, tipografia estilo manga con un gato espadachin inspirado en Zoro de One Piece">
+            </a>
+            <!-- logo para web -->
+            <a href="../index.html" class="logo d-none d-lg-flex">
+                <img src="../img/general/logo-transparente.png"
+                     alt="logo de litufiguras, tipografia estilo manga con un gato espadachin inspirado en Zoro de One Piece">
+            </a>
+            <!-- boton hamburguesa solo visible en mobile -->
+            <button class="navbar-toggler d-lg-none hamburger-btn"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuFlotante"
+                    aria-controls="menuFlotante"
+                    aria-expanded="false"
+                    aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Ícono de carrito -->
+            <a href="../html/carrito.html" class="nav-carrito d-none d-lg-flex">
+                <img src="../img/general/carrito.png" alt="carrito de compras color morado">
+                    <span id="contador-carrito" class="contador-carrito"></span>
+            </a>
+            <!-- menu para desktop -->
+            <nav class="estantes-home d-none d-lg-flex">
+                <a href="../html/figuras.html" class="text-decoration-none text-light">Estante de Figuras</a>
+                <a href="../html/lectura.html" class="text-decoration-none text-light">Estante de Lectura</a>
+            </nav>
+        </header>
+ 
+        <!-- menu flotante mobile -->
+        <div id="menuFlotante"
+             class="collapse position-fixed top-0 start-0 mt-5 ms-2"
+             style="z-index:1040;">
+            <div class="card shadow menu-panel">
+                <div class="list-group list-group-flush">
+                    <a href="../html/figuras.html" class="list-group-item list-group-item-action">Estante de Figuras</a>
+                    <a href="../html/lectura.html" class="list-group-item list-group-item-action">Estante de Lectura</a>
+                    <a href="../html/carrito.html" class="list-group-item list-group-item-action">🛒 Tu Carrito</a>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- contenido principal -->
+        <main>
+            <h1>Tu Carrito</h1>
+            <div id="carrito-vacio" class="carrito-vacio">
+                <p>No tienes productos en el carrito.</p>
+                <a href="../index.html" class="btn-volver">← Volver a la tienda</a>
+            </div>
+            <div id="contenedor-tabla">
+                <table class="tabla-carrito">
+                    <thead>
+                        <tr>
+                            <th>Producto</th>
+                            <th>Precio unitario</th>
+                            <th>Cantidad</th>
+                            <th>Subtotal</th>
+                            <th>Eliminar</th>
+                        </tr>
+                    </thead>
+                    <tbody id="cuerpo-tabla">
+                    </tbody>
+                </table>
+                <div class="resumen-carrito">
+                    <p id="total-carrito" class="total-carrito"></p>
+                    <div class="botones-resumen">
+                        <button id="btn-vaciar"  class="btn-vaciar">🗑️ Vaciar carrito</button>
+                        <button id="btn-comprar" class="btn-comprar">💳 Finalizar compra</button>
+                    </div>
+                </div>
+            </div>
+            <p id="mensaje-feedback" class="mensaje"></p>
+ 
+        </main>
+ 
+        <footer>
+            <nav>
+                <ul>
+                    <li><a href="../html/politicas.html">Políticas</a></li>
+                    <li>Preguntas frecuentes</li>
+                    <li>Servicio al cliente</li>
+                </ul>
+                <div class="social">
+                    <h4>Redes sociales</h4>
+                    <a href="https://www.instagram.com/litufiguras" target="_blank">
+                        <img src="../img/general/insta.png" alt="logo instagram sencillo, fondo transparente">
+                    </a>
+                </div>
+            </nav>
+        </footer>
+ 
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+                crossorigin="anonymous"></script>
+        <script src="../js/index.js"></script>
+    </body>
+</html>

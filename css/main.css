@@ -1,0 +1,366 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* estilos generales */
+html {
+  height: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  color: #EBE8C6;
+  background-color: #181818;
+  font-family: "Lilita One", sans-serif;
+  overflow-x: hidden;
+}
+
+main {
+  flex: 1;
+}
+
+/* estilos del header */
+header {
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  background: #181818;
+}
+header .mx-auto img {
+  width: 10rem;
+  height: 5rem;
+}
+header .estantes-home {
+  padding-right: 50rem;
+  column-gap: 2rem;
+}
+header button {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* estilos del main */
+main {
+  flex: 1;
+  text-align: center;
+}
+main h1, main h2 {
+  background-color: #4D0359;
+  font-style: italic;
+  margin-bottom: 4rem;
+}
+main h3 {
+  font-size: larger;
+}
+main .carousel-item img {
+  height: 20rem;
+  padding-bottom: 4rem;
+}
+main .productos {
+  display: grid;
+  grid-template-columns: repeat(2, 50%);
+  grid-auto-rows: auto;
+  row-gap: 4rem;
+  column-gap: 0.2rem;
+  margin-bottom: 4rem;
+}
+main .productos .producto:hover {
+  transform: scale(1.1);
+  transition: 0.5s;
+}
+main .productos .producto img {
+  width: 10rem;
+  height: 10rem;
+  border: 0.1rem solid #EBE8C6;
+  margin-bottom: 0.2rem;
+}
+main .productos .producto img:hover {
+  box-shadow: 5px 5px 5px 5px #4D0359;
+}
+main .productos .producto .precio {
+  text-decoration: underline;
+}
+main .productos .producto button {
+  background-color: #4D0359;
+}
+
+/* estilos del footer */
+footer {
+  background-color: #4D0359;
+}
+footer nav {
+  display: flex;
+  justify-content: space-between;
+}
+footer nav a {
+  color: #EBE8C6;
+}
+footer nav a img {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+footer nav .social {
+  margin-right: 1rem;
+}
+footer nav .social h4 {
+  font-size: larger;
+}
+
+header .estantes-figuras {
+  padding-right: 42rem;
+  gap: 2rem;
+}
+
+header .estantes-lectura {
+  padding-right: 45rem;
+  gap: 2rem;
+}
+
+header .estantes-politicas {
+  padding-right: 50rem;
+  gap: 2rem;
+}
+
+main .sub-pag {
+  margin-bottom: 4rem;
+}
+main .politicas-p {
+  padding-left: 2rem;
+  padding-right: 2rem;
+  margin-bottom: 4rem;
+}
+
+.nav-carrito {
+  width: 6rem;
+  height: 6rem;
+}
+
+.contador-carrito {
+  color: #EBE8C6;
+}
+
+.carrito-vacio {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #EBE8C6;
+}
+.carrito-vacio p {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.btn-volver {
+  display: inline-block;
+  background-color: #1a1a2e;
+  color: #EBE8C6;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+.btn-volver:hover {
+  background-color: rgb(11.2666666667, 11.2666666667, 19.9333333333);
+}
+
+.tabla-carrito {
+  width: 100%;
+  border-collapse: collapse;
+  background: #4D0359;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+.tabla-carrito th, .tabla-carrito td {
+  padding: 2px 2px;
+  text-align: left;
+  border-bottom: 1px solid #EBE8C6;
+}
+.tabla-carrito thead {
+  background-color: #1a1a2e;
+  color: #EBE8C6;
+}
+.tabla-carrito tbody tr:hover {
+  background-color: #1a1a2e;
+}
+
+.celda-cantidad {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-restar-carrito, .btn-sumar-carrito {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #EBE8C6;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+.btn-restar-carrito:hover, .btn-sumar-carrito:hover {
+  background-color: rgb(214.5, 214.5, 214.5);
+}
+
+.btn-eliminar {
+  background: none;
+  border: 1px solid #e63946;
+  color: #e63946;
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.2s, color 0.2s;
+}
+.btn-eliminar:hover {
+  background-color: #e63946;
+  color: #EBE8C6;
+}
+
+.resumen-carrito {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.total-carrito {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.botones-resumen {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.btn-comprar, .btn-vaciar {
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-vaciar {
+  background-color: #e63946;
+}
+.btn-vaciar:hover {
+  background-color: rgb(209.5426008969, 26.4573991031, 40.2152466368);
+}
+
+.btn-comprar {
+  background-color: #2d6a4f;
+}
+.btn-comprar:hover {
+  background-color: rgb(29.8013245033, 70.1986754967, 52.3178807947);
+}
+
+#mensaje-feedback {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  min-height: 1.2rem;
+}
+#mensaje-feedback.mensaje-ok {
+  color: green;
+}
+#mensaje-feedback.mensaje-error {
+  color: #e63946;
+}
+
+/* MQ TABLET */
+@media screen and (min-width: 768px) {
+  /* estilos del header */
+  header {
+    padding: 0.5rem 1rem;
+  }
+  header .mx-auto img {
+    width: 12rem;
+    height: 8rem;
+  }
+  /* estilos del main */
+  main .politicas-p {
+    padding-left: 5rem;
+    padding-right: 5rem;
+  }
+  main .productos {
+    display: grid;
+    grid-template-columns: repeat(3, 33.3%);
+    grid-auto-rows: auto;
+    row-gap: 5rem;
+    column-gap: 0.2rem;
+    margin-bottom: 4rem;
+  }
+  main .productos .producto img {
+    width: 15rem;
+    height: 15rem;
+    border: 0.1rem solid #EBE8C6;
+    margin-bottom: 0.3rem;
+  }
+  main .carousel-item img {
+    height: 30rem;
+  }
+  main .tabla-carrito th, main .tabla-carrito td {
+    padding: 1px 1px;
+    font-size: 1.2rem;
+  }
+  main .resumen-carrito {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  main .botones-resumen {
+    flex-direction: column;
+  }
+  main .btn-vaciar, main .btn-comprar {
+    width: 100%;
+  }
+}
+/* MQ DESKTOP */
+@media screen and (min-width: 1024px) {
+  /* estilos del header */
+  header .logo img {
+    width: 10rem;
+    height: 6.5rem;
+  }
+  /* estilos del main */
+  main .politicas-p {
+    padding-left: 40rem;
+    padding-right: 40rem;
+  }
+  main .productos {
+    display: grid;
+    grid-template-columns: repeat(4, 25%);
+    grid-auto-rows: auto;
+    row-gap: 10rem;
+    column-gap: 0.2rem;
+    margin-bottom: 4rem;
+  }
+  main .productos .producto img {
+    width: 20rem;
+    height: 20rem;
+    border: 0.1rem solid #EBE8C6;
+    margin-bottom: 0.4rem;
+  }
+  main .carousel-item img {
+    height: 40rem;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
